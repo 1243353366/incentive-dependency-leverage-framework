@@ -925,3 +925,7 @@ The objective is not maximum leverage. It is **sound judgment, effective action,
 ---
 
 Thanks for reading. More of my work: [github.com/1243353366](https://github.com/1243353366).
+
+## Lever fields
+blocks-execution / exit-cost / who-controls / reversible-by-whom; hard vs soft.
+Per-lever disconfirming signature stated before acting.
